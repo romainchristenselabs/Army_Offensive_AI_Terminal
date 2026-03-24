@@ -1,0 +1,8 @@
+Equipment inventory
+Formation: Recon Det 13/ARC
+Year: 2024
+- Avalanche shovels: 24
+- Avalanche probes: 24
+- Handheld radios: 18
+- Batteries: 60
+Remarks: Stock OK; replacement planned Q2.

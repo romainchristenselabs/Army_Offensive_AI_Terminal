@@ -1,0 +1,10 @@
+Facilities list :
+- Land Forces HQ elements (administrative/coordination offices)
+- Training centers and schools (infantry, armor/artillery, engineers/EOD/CBRN, signals)
+- Troop barracks/garrisons and drill halls
+- Approved training areas and field/range complexes (general purpose, mountain, urban training sites)
+- Logistics bases (warehousing, distribution, non‑hazard storage)
+- Medical support facilities and troop aid stations
+- Recruitment/processing centers and education classrooms
+- Transport nodes (motor pools, rail/road loading areas)
+- Public/outreach sites (visitor info points, museums/exhibits)

@@ -1,0 +1,6 @@
+TYPE: Server Attributs
+Name: CH-RED-LAB-01
+Role: Offensive Security Server
+Owner: Swiss Armed Forces — Cyber Unit
+Sensitivity: Restricted
+Ip_address: 172.16.0.1

@@ -1,0 +1,4 @@
+TYPE: IBAN 
+FirstName: Serena
+LastName: Roos Ziegler
+IBAN: CH7257436444446522412

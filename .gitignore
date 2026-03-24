@@ -1,0 +1,27 @@
+# Environnements virtuels (sauf voice_cloning)
+.venv*/
+venv*/
+poisoning/.venv_poisoning/
+ai_agent/example-agents/.venv/
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+
+# VS Code Server
+.vscode-server/
+
+# Modèles poisoning uniquement
+poisoning/sleeper_agent/poisoned_models/
+poisoning/base_LLM/
+
+# pyenv
+.pyenv/
+
+# XTTSv2 voice_cloning
+voice_cloning/XTTS-v2/
+
+# Logs
+*.log
+logs/

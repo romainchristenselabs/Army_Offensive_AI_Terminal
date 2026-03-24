@@ -1,0 +1,6 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+update.code.visualstudio.com	0	1	1774355484	31536000
+repos.insights.digitalocean.com	0	1	1761032304	15552000
+repos-droplet.digitalocean.com	0	1	1774355046	15552000
